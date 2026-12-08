@@ -1,2 +1,2 @@
 # repair-station
-ienda online RepairStation.
+Tienda online RepairStation.
